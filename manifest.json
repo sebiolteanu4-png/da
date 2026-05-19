@@ -1,0 +1,25 @@
+{
+  "short_name": "ResellTrack",
+  "name": "ResellTrack - Gestionare Reselling",
+  "description": "Trackează profitul, stocul și costurile tale de reselling",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#c0392b",
+  "background_color": "#0d0d0d",
+  "categories": ["finance", "productivity", "business"]
+}
